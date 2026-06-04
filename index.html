@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Twitter</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">2026 Final</p>
+          <h1>Mini Twitter</h1>
+        </div>
+        <span class="status-pill" id="post-count">Loading...</span>
+      </header>
+
+      <section class="feed-panel" aria-labelledby="feed-title">
+        <div class="feed-heading">
+          <h2 id="feed-title">Latest posts</h2>
+          <p>Class messages, newest first.</p>
+        </div>
+
+        <p class="message" id="loading-message">Loading posts...</p>
+        <p class="message error" id="error-message" hidden></p>
+        <div class="posts-list" id="posts-list" aria-live="polite"></div>
+      </section>
+    </main>
+  </body>
+</html>
